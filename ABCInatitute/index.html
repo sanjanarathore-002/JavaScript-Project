@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC INSTITUTE</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+<div class="max-w-4xl mx-auto bg-white p-6">
+
+    <h1 class="text-center font-bold text-3xl">ABC INSTITUTE</h1>
+    <p class="text-center font-bold text-sm">
+        Pipliyahana Indore (M.P) Ph. 88152-10960
+    </p>
+
+    <h2 class="text-center font-bold text-xl border-y-2 my-6">RECEIPT</h2>
+
+    <!-- DATE -->
+    <div class="text-end border-b pb-3">
+        <label class="font-bold">Date:</label>
+        <input type="date" id="receiptDate" onchange="Date_selete()" class="border px-2">
+    </div>
+
+    <!-- NAME -->
+    <div class="border-b mt-4 pb-3">
+        <label class="font-bold">Student Name:</label>
+        <input type="text" id="studentName" disabled class="border px-2">
+    </div>
+
+    <div class="mt-6 flex gap-6 items-start">
+
+        <!-- TABLE -->
+        <table class="w-full border border-gray-500 border-separate border-spacing-4">
+            <tbody>
+            <tr>
+                <td class="border p-2">Course</td>
+                <td class="border p-2">
+                    <select id="courses" disabled class="border w-full" onchange="SelectCourse()">
+                        <option value="">Select Course</option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="C">C</option>
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="C++">C++</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="border p-2">Pay Fee</td>
+                <td class="border p-2">
+                    <input id="fee" disabled class="w-full bg-gray-100">
+                </td>
+            </tr>
+
+          
+
+            <tr>
+                <td class="border p-2">CGST (9%)</td>
+                <td class="border p-2"><input id="cgst" disabled class="w-full bg-gray-100"></td>
+            </tr>
+
+            <tr>
+                <td class="border p-2">SGST (9%)</td>
+                <td class="border p-2"><input id="sgst" disabled class="w-full bg-gray-100"></td>
+            </tr>
+
+            <tr>
+                <td class="border p-2">GST Total</td>
+                <td class="border p-2"><input id="GST" disabled class="w-full bg-gray-100"></td>
+            </tr>
+
+            <tr>
+                <td class="border p-2 font-bold">Total</td>
+                <td class="border p-2"><input id="total" disabled class="w-full bg-gray-100"></td>
+            </tr>
+            </tbody>
+        </table>
+
+        <!-- BUTTON -->
+        <div class="min-w-[180px]">
+            <button id="discountBtn"
+                    onclick="toggleDiscount()"
+                    class="bg-green-500 text-white px-4 py-2 rounded w-full">
+                Apply Discount
+            </button>
+
+            
+<div class="mt-3">
+    <div id="discountApply">
+
+    <div id="discountPercentBox"
+         class="hidden text-green-600 font-bold text-sm mt-1">
+        Total % Discount :- <span id="discountPercent">0</span>%
+        Discount Price:- <span id="discountPrice">0</span>
+        Original Price:- <span id="originalPrice">0</span>
+        Pay Fee:- <span id="payFee">0</span>
+    </div>
+    </div>
+</div>
+        </div>
+
+
+        
+    </div>
+
+    <div class="text-center mt-6">
+        <button onclick="window.print()"
+                class="bg-blue-500 text-white px-6 py-2 rounded">
+            PRINT RECEIPT
+        </button>
+    </div>
+
+</div>
+
+
+
+<script src="Script.js"></script>
+</body>
+</html>

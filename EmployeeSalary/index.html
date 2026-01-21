@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Salary Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js"></script>
+    <style>
+        .error_txt, .select_error, .error_epds, .error_epd,
+        .error_hr, .error_travel, .error_sd, .error_mb, .error_food {
+            color: red;
+            font-size: 0.9em;
+            margin-left: 5px;
+        }
+        #cl_day { display: none; }
+    </style>
+</head>
+<body>
+    <h2>Employee Salary Calculator</h2>
+    <label>Year: </label>
+    <input type="text" id="Year">
+    <span class="error_txt"></span>
+     <span class="select_error"></span><br><br>
+
+    <label>Select Month: </label>
+    <select id="month" disabled>
+        <option value="">Select Month</option>
+        <option value="1">Jan</option>
+        <option value="2">Feb</option>
+        <option value="3">Mar</option>
+        <option value="4">Apr</option>
+        <option value="5">May</option>
+        <option value="6">Jun</option>
+        <option value="7">Jul</option>
+        <option value="8">Aug</option>
+        <option value="9">Sep</option>
+        <option value="10">Oct</option>
+        <option value="11">Nov</option>
+        <option value="12">Dec</option>
+    </select>
+   <br><br>
+
+    <label>Total Days in Month: </label>
+    <input type="text" id="tdin" disabled readonly><br><br>
+
+    <label>Employee Per Day Salary: </label>
+    <input type="text" id="epds" disabled><span class="error_epds"></span><br><br>
+
+    <label>Employee Present Days: </label>
+    <input type="text" id="epd" disabled><span class="error_epd"></span><br><br>
+
+    <label>Employee Absent Days: </label>
+    <input type="text" id="ead" disabled readonly><br><br>
+
+    <label>Allow CL: </label>
+    <input type="radio" name="cl" class="radio_btn" value="yes" disabled> Yes
+    <input type="radio" name="cl" class="radio_btn" value="no" disabled> No <br><br>
+
+    <div id="cl_day">
+        <label>Enter CL Days: </label>
+        <input type="text" id="ecd"><br><br>
+
+        <label>Total Present Days: </label>
+        <input type="text" id="etpd" disabled readonly><br><br>
+
+        <label>Total Absent Days: </label>
+        <input type="text" id="etad" disabled readonly><br><br>
+    </div>
+
+    <label>Employee Basic Salary: </label>
+    <input type="text" id="ebs" placeholder="Basic Salary" disabled><br><br>
+
+    <h3>Additional Allowances (%)</h3>
+    <label>HR%: </label>
+    <input type="text" id="hr"><span id="hr_num"></span><span class="error_hr"></span><br><br>
+
+    <label>Travel%: </label>
+    <input type="text" id="travel"><span id="travel_num"></span><span class="error_travel"></span><br><br>
+
+    <label>SD%: </label>
+    <input type="text" id="sd"><span id="sd_num"></span><span class="error_sd"></span><br><br>
+
+    <label>MB%: </label>
+    <input type="text" id="mb"><span id="mb_num"></span><span class="error_mb"></span><br><br>
+
+    <label>Food%: </label>
+    <input type="text" id="food"><span id="food_num"></span><span class="error_food"></span><br><br>
+
+    <label>Addition Salary Amount: </label>
+    <input type="text" id="asa" disabled readonly><br><br>
+
+    <label>Employee Total Salary: </label>
+    <input type="text" id="ets" disabled readonly><br><br>
+    <script src="scrite.js"></script>
+</body>
+</html>
